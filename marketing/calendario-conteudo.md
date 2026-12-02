@@ -58,6 +58,7 @@ Os temas alternam entre três ângulos, nessa ordem, pra não cansar o feed:
 - [x] 2026-11-25 — Dor do cliente — Comentário ou direct sem resposta no Instagram faz o cliente achar que ninguém cuida do perfil (e ele procura outro que responde) (tema novo, inventado pela rotina — fila estava vazia)
 - [x] 2026-11-27 — Aprofundar serviço — Consultoria: pontual ou contínua, qual faz sentido pro seu negócio (tema novo, inventado pela rotina — fila estava vazia)
 - [x] 2026-11-30 — Educativo — Enquete e caixa de perguntas no Stories: como usar certo (tema novo, inventado pela rotina — fila estava vazia)
+- [x] 2026-12-02 — Dor do cliente — Foto escura, borrada ou cortada errado no feed faz o cliente desconfiar do serviço antes de perguntar o preço (tema novo, inventado pela rotina — fila estava vazia)
 
 ## Histórico (a rotina adiciona uma linha aqui a cada post gerado)
 
@@ -108,3 +109,4 @@ Os temas alternam entre três ângulos, nessa ordem, pra não cansar o feed:
 | 2026-11-25 | Dor do cliente — Comentário ou direct sem resposta no Instagram faz o cliente achar que ninguém cuida do perfil | `marketing/conteudo/carrossel-dm-sem-resposta-instagram-2026-11-25/` |
 | 2026-11-27 | Aprofundar serviço — Consultoria: pontual ou contínua, qual faz sentido pro seu negócio | `marketing/conteudo/carrossel-consultoria-pontual-ou-continua-2026-11-27/` |
 | 2026-11-30 | Educativo — Enquete e caixa de perguntas no Stories: como usar certo | `marketing/conteudo/carrossel-enquete-caixa-perguntas-stories-2026-11-30/` |
+| 2026-12-02 | Dor do cliente — Foto escura, borrada ou cortada errado no feed faz o cliente desconfiar do serviço | `marketing/conteudo/carrossel-fotos-feed-ruins-desconfianca-2026-12-02/` |
