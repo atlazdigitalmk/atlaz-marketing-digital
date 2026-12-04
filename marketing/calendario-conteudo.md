@@ -59,6 +59,7 @@ Os temas alternam entre três ângulos, nessa ordem, pra não cansar o feed:
 - [x] 2026-11-27 — Aprofundar serviço — Consultoria: pontual ou contínua, qual faz sentido pro seu negócio (tema novo, inventado pela rotina — fila estava vazia)
 - [x] 2026-11-30 — Educativo — Enquete e caixa de perguntas no Stories: como usar certo (tema novo, inventado pela rotina — fila estava vazia)
 - [x] 2026-12-02 — Dor do cliente — Foto escura, borrada ou cortada errado no feed faz o cliente desconfiar do serviço antes de perguntar o preço (tema novo, inventado pela rotina — fila estava vazia)
+- [x] 2026-12-04 — Aprofundar serviço — Sites: site institucional ou landing page, qual faz sentido pro seu negócio (tema novo, inventado pela rotina — fila estava vazia)
 
 ## Histórico (a rotina adiciona uma linha aqui a cada post gerado)
 
@@ -110,3 +111,4 @@ Os temas alternam entre três ângulos, nessa ordem, pra não cansar o feed:
 | 2026-11-27 | Aprofundar serviço — Consultoria: pontual ou contínua, qual faz sentido pro seu negócio | `marketing/conteudo/carrossel-consultoria-pontual-ou-continua-2026-11-27/` |
 | 2026-11-30 | Educativo — Enquete e caixa de perguntas no Stories: como usar certo | `marketing/conteudo/carrossel-enquete-caixa-perguntas-stories-2026-11-30/` |
 | 2026-12-02 | Dor do cliente — Foto escura, borrada ou cortada errado no feed faz o cliente desconfiar do serviço | `marketing/conteudo/carrossel-fotos-feed-ruins-desconfianca-2026-12-02/` |
+| 2026-12-04 | Aprofundar serviço — Sites: site institucional ou landing page, qual faz sentido pro seu negócio | `marketing/conteudo/carrossel-sites-institucional-ou-landing-page-2026-12-04/` |
