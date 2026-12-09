@@ -61,6 +61,7 @@ Os temas alternam entre três ângulos, nessa ordem, pra não cansar o feed:
 - [x] 2026-12-02 — Dor do cliente — Foto escura, borrada ou cortada errado no feed faz o cliente desconfiar do serviço antes de perguntar o preço (tema novo, inventado pela rotina — fila estava vazia)
 - [x] 2026-12-04 — Aprofundar serviço — Sites: site institucional ou landing page, qual faz sentido pro seu negócio (tema novo, inventado pela rotina — fila estava vazia)
 - [x] 2026-12-07 — Educativo — Marcação de localização no post e no Stories: como ajuda o cliente da sua região a te achar (tema novo, inventado pela rotina — fila estava vazia)
+- [x] 2026-12-09 — Dor do cliente — Feed bonito mas sem contato visível faz o cliente interessado desistir sem te procurar (tema novo, inventado pela rotina — fila estava vazia)
 
 ## Histórico (a rotina adiciona uma linha aqui a cada post gerado)
 
@@ -114,3 +115,4 @@ Os temas alternam entre três ângulos, nessa ordem, pra não cansar o feed:
 | 2026-12-02 | Dor do cliente — Foto escura, borrada ou cortada errado no feed faz o cliente desconfiar do serviço | `marketing/conteudo/carrossel-fotos-feed-ruins-desconfianca-2026-12-02/` |
 | 2026-12-04 | Aprofundar serviço — Sites: site institucional ou landing page, qual faz sentido pro seu negócio | `marketing/conteudo/carrossel-sites-institucional-ou-landing-page-2026-12-04/` |
 | 2026-12-07 | Educativo — Marcação de localização no post e no Stories: como ajuda o cliente da sua região a te achar | `marketing/conteudo/carrossel-localizacao-instagram-cliente-perto-2026-12-07/` |
+| 2026-12-09 | Dor do cliente — Feed bonito mas sem contato visível faz o cliente interessado desistir sem te procurar | `marketing/conteudo/carrossel-feed-sem-contato-visivel-2026-12-09/` |
