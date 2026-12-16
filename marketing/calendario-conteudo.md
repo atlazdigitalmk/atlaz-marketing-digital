@@ -64,6 +64,7 @@ Os temas alternam entre três ângulos, nessa ordem, pra não cansar o feed:
 - [x] 2026-12-09 — Dor do cliente — Feed bonito mas sem contato visível faz o cliente interessado desistir sem te procurar
 - [x] 2026-12-11 — Aprofundar serviço — Consultoria: quanto tempo leva pra ver o primeiro resultado depois do diagnóstico (tema novo, inventado pela rotina — fila estava vazia) (tema novo, inventado pela rotina — fila estava vazia)
 - [x] 2026-12-14 — Educativo — Grade do feed: por que pensar na sequência de posts, não só em cada post isolado (tema novo, inventado pela rotina — fila estava vazia)
+- [x] 2026-12-16 — Dor do cliente — Horário ou endereço errado no Google Meu Negócio faz o cliente desistir antes de chegar até você (tema novo, inventado pela rotina — fila estava vazia)
 
 ## Histórico (a rotina adiciona uma linha aqui a cada post gerado)
 
@@ -120,3 +121,4 @@ Os temas alternam entre três ângulos, nessa ordem, pra não cansar o feed:
 | 2026-12-09 | Dor do cliente — Feed bonito mas sem contato visível faz o cliente interessado desistir sem te procurar | `marketing/conteudo/carrossel-feed-sem-contato-visivel-2026-12-09/` |
 | 2026-12-11 | Aprofundar serviço — Consultoria: quanto tempo leva pra ver o primeiro resultado depois do diagnóstico | `marketing/conteudo/carrossel-consultoria-primeiro-resultado-2026-12-11/` |
 | 2026-12-14 | Educativo — Grade do feed: por que pensar na sequência de posts, não só em cada post isolado | `marketing/conteudo/carrossel-grade-feed-sequencia-posts-2026-12-14/` |
+| 2026-12-16 | Dor do cliente — Horário ou endereço errado no Google Meu Negócio faz o cliente desistir antes de chegar até você | `marketing/conteudo/carrossel-google-meu-negocio-desatualizado-2026-12-16/` |
