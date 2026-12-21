@@ -66,6 +66,7 @@ Os temas alternam entre três ângulos, nessa ordem, pra não cansar o feed:
 - [x] 2026-12-14 — Educativo — Grade do feed: por que pensar na sequência de posts, não só em cada post isolado (tema novo, inventado pela rotina — fila estava vazia)
 - [x] 2026-12-16 — Dor do cliente — Horário ou endereço errado no Google Meu Negócio faz o cliente desistir antes de chegar até você (tema novo, inventado pela rotina — fila estava vazia)
 - [x] 2026-12-18 — Aprofundar serviço — Mídia social pronta: como é decidido o formato de cada post (carrossel, post único, Stories) (tema novo, inventado pela rotina — fila estava vazia)
+- [x] 2026-12-21 — Educativo — Respostas rápidas no Instagram: como configurar sem parecer resposta de robô (tema novo, inventado pela rotina — fila estava vazia)
 
 ## Histórico (a rotina adiciona uma linha aqui a cada post gerado)
 
@@ -124,3 +125,4 @@ Os temas alternam entre três ângulos, nessa ordem, pra não cansar o feed:
 | 2026-12-14 | Educativo — Grade do feed: por que pensar na sequência de posts, não só em cada post isolado | `marketing/conteudo/carrossel-grade-feed-sequencia-posts-2026-12-14/` |
 | 2026-12-16 | Dor do cliente — Horário ou endereço errado no Google Meu Negócio faz o cliente desistir antes de chegar até você | `marketing/conteudo/carrossel-google-meu-negocio-desatualizado-2026-12-16/` |
 | 2026-12-18 | Aprofundar serviço — Mídia social pronta: como é decidido o formato de cada post (carrossel, post único, Stories) | `marketing/conteudo/carrossel-midia-social-formato-de-cada-post-2026-12-18/` |
+| 2026-12-21 | Educativo — Respostas rápidas no Instagram: como configurar sem parecer resposta de robô | `marketing/conteudo/carrossel-respostas-rapidas-sem-parecer-robo-2026-12-21/` |
