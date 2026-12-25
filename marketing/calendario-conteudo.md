@@ -68,6 +68,7 @@ Os temas alternam entre três ângulos, nessa ordem, pra não cansar o feed:
 - [x] 2026-12-18 — Aprofundar serviço — Mídia social pronta: como é decidido o formato de cada post (carrossel, post único, Stories) (tema novo, inventado pela rotina — fila estava vazia)
 - [x] 2026-12-21 — Educativo — Respostas rápidas no Instagram: como configurar sem parecer resposta de robô (tema novo, inventado pela rotina — fila estava vazia)
 - [x] 2026-12-23 — Dor do cliente — Não dizer o prazo de entrega faz o cliente achar que você não tem controle do próprio trabalho (mesmo entregando certinho) (tema novo, inventado pela rotina — fila estava vazia)
+- [x] 2026-12-25 — Aprofundar serviço — Sites: o que pedimos antes de começar (textos, fotos, acessos) pra não travar o projeto (tema novo, inventado pela rotina — fila estava vazia)
 
 ## Histórico (a rotina adiciona uma linha aqui a cada post gerado)
 
@@ -128,3 +129,4 @@ Os temas alternam entre três ângulos, nessa ordem, pra não cansar o feed:
 | 2026-12-18 | Aprofundar serviço — Mídia social pronta: como é decidido o formato de cada post (carrossel, post único, Stories) | `marketing/conteudo/carrossel-midia-social-formato-de-cada-post-2026-12-18/` |
 | 2026-12-21 | Educativo — Respostas rápidas no Instagram: como configurar sem parecer resposta de robô | `marketing/conteudo/carrossel-respostas-rapidas-sem-parecer-robo-2026-12-21/` |
 | 2026-12-23 | Dor do cliente — Não dizer o prazo de entrega faz o cliente achar que você não tem controle do próprio trabalho | `marketing/conteudo/carrossel-prazo-entrega-nao-comunicado-2026-12-23/` |
+| 2026-12-25 | Aprofundar serviço — Sites: o que pedimos antes de começar (textos, fotos, acessos) pra não travar o projeto | `marketing/conteudo/carrossel-sites-briefing-antes-de-comecar-2026-12-25/` |
